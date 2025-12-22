@@ -1,0 +1,39 @@
+/* src/style.css */
+:root {
+  --primary: #4f46e5;
+  --primary-light: #e0e7ff;
+  --bg-slate: #f8fafc;
+  --text-main: #1e293b;
+  --text-sub: #64748b;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-slate);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+
+/* 动画定义 */
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(-5%); }
+  50% { transform: translateY(0); }
+}
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-bounce-slow { animation: bounce-slow 3s infinite ease-in-out; }
+.animate-spin-slow { animation: spin-slow 8s linear infinite; }
+.animate-fade-up { animation: fade-in-up 0.5s ease-out forwards; }
