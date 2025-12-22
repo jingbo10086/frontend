@@ -152,7 +152,7 @@ const handleVideo = async (lesson) => {
 /* Landing View */
 .landing-view { text-align: center; max-width: 800px; width: 100%; margin-top: 60px; }
 .hero-text h1 { font-size: 42px; font-weight: 800; color: #1e293b; margin-bottom: 16px; letter-spacing: -1px; }
-.text-gradient { background: linear-gradient(135deg, #4f46e5, #ec4899); -webkit-background-clip: text; color: transparent; }
+.text-gradient { background: linear-gradient(135deg, #4f46e5, #ec4899); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .hero-text p { color: #64748b; font-size: 16px; margin-bottom: 48px; }
 
 .upload-card { background: white; border-radius: 24px; box-shadow: 0 20px 40px -10px rgba(0,0,0,0.08); padding: 12px; }
